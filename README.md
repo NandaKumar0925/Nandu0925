@@ -9,7 +9,7 @@
   <a href="https://linkedin.com/in/nanda-kumar">
     <img src="https://img.shields.io/badge/LinkedIn-Nanda%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <a href="mailto:nanda8096@gmail.com">
+  <a href="mailto:nandu8096@gmail.com">
     <img src="https://img.shields.io/badge/Email-nanda8096%40gmail.com-D14836?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
 </p>
